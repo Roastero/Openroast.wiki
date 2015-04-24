@@ -1,10 +1,13 @@
 So you want to develop for Roastero, eh? Welcome aboard! Below is a set of instructions for setting up a development environment on your desired platform. 
 
-### Requirements
+## Requirements
 - Python 3+
 - PyQt5
 - matplotlib 1.4+
 - pyserial
+
+##Drivers
+Please refer to our wiki page on [Installing Drivers](https://github.com/Roastero/Roastero/wiki/Installing-Drivers) to ensure you have the appropriate drivers installed.
 
 ### Mac
 
