@@ -1,7 +1,7 @@
 This is a guide to install the appropriate drivers on your desired platform for the FreshRoast SR700.
 
 ##Windows & Linux
-The drivers should work out of the box. If you have problems you can always
+The drivers should work out of the box. If you have problems you can always download
 the source from the official site here:
 http://www.wch.cn/downloads.php?name=pro&proid=5
 
