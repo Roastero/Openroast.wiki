@@ -1,4 +1,4 @@
-In order to keep our color palette uniform across all of the Roastero applications, please follow the color guidelines outlined below. 
+In order to keep our color palette uniform across all of the Openroast applications, please follow the color guidelines outlined below. 
 
 ## Main Colors
 - White: #fff
