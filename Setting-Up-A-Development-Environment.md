@@ -1,4 +1,4 @@
-So you want to develop for Roastero, eh? Welcome aboard! Below is a set of instructions for setting up a development environment on your desired platform. 
+So you want to develop for Openroast, eh? Welcome aboard! Below is a set of instructions for setting up a development environment on your desired platform. 
 
 ## Requirements
 - Python 3+
@@ -7,12 +7,12 @@ So you want to develop for Roastero, eh? Welcome aboard! Below is a set of instr
 - pyserial
 
 ##Drivers
-Please refer to our wiki page on [Installing Drivers](https://github.com/Roastero/Roastero/wiki/Installing-Drivers) to ensure you have the appropriate drivers installed.
+Please refer to our wiki page on [Installing Drivers](https://github.com/Roastero/openroast/wiki/Installing-Drivers) to ensure you have the appropriate drivers installed.
 
 ### Mac
 
-    git clone https://github.com/Roastero/Roastero.git
-    cd Roastero
+    git clone https://github.com/Roastero/openroast.git
+    cd openroast
     brew install Python3
     pip install virtualenv
     virtualenv env -p Python3
@@ -52,14 +52,14 @@ The same goes for pyqt5. You will have to download it from [here](http://www.riv
 
     sudo apt-get install git python3-pyqt5 python3-pip libfreetype6 libfreetype6-dev
     sudo pip3 install matplotlib pyserial
-    git clone https://github.com/Roastero/Roastero.git
-    cd Roastero/roastero
-    python3 roastero.py
+    git clone https://github.com/Roastero/openroast.git
+    cd openroast/openroast
+    python3 openroast.py
 
 ## Fedora 21 Linux
 
     sudo yum install python3-devel freetype-devel gcc gcc-c++
     sudo pip3 install pyserial matplotlib python-qt5
     git clone https://github.com/Roastero/Roastero.git
-    cd Roastero/roaster
+    cd openroast/openroast
     python3 roastero.py
