@@ -15,12 +15,12 @@ Please refer to our wiki page on [Installing Drivers](https://github.com/Roaster
     cd Openroast
     brew install Python3
     pip install virtualenv
-    virtualenv env -p Python3
-    source env/bin/activate
+    virtualenv venv -p Python3
+    source venv/bin/activate
     pip install matplotlib pyserial
     brew install PyQt5 qt5
-    cp -r /usr/local/Cellar/pyqt5/5.4/lib/python3.4/site-packages/PyQt5 env/lib/python3.4/site-packages/
-    cp /usr/local/lib/python3.4/site-packages/sip* env/lib/python3.4/site-packages/
+    cp -r /usr/local/Cellar/pyqt5/5.5_1/lib/python3.5/site-packages/PyQt5 venv/lib/python3.5/site-packages/
+    cp /usr/local/lib/python3.5/site-packages/sip* venv/lib/python3.5/site-packages/
 
 #### Patching PySerial for Mac
 
