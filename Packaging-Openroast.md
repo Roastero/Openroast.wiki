@@ -1,7 +1,7 @@
 ## Mac
 ```
 pip3 install cx-freeze
-python3 setup.py bdist_mac --qt-menu-nib=/usr/local/Cellar/qt5/5.5.0_1/plugins/platforms/
+python3 setup.py bdist_mac --qt-menu-nib=/usr/local/Cellar/qt5/5.5.1_1/plugins/platforms/
 cp
 python3 setup.py bdist_dmg
 ```
