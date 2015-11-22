@@ -1,4 +1,4 @@
-Packaging python applications in general is rather flaky, and Openroast is no exception. The steps below are known to work at the time of writing.
+Packaging python applications in general is rather flaky, and Openroast is no exception. The steps below are known to work at the time of writing. Run the following commands from the base Openroast directory.
 
 ## Mac
 ```
