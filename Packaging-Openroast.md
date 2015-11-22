@@ -1,4 +1,3 @@
-# Packaging Openroast
 Packaging python applications in general is rather flaky, and Openroast is no exception. The steps below are known to work at the time of writing.
 
 ## Mac
