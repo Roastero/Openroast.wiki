@@ -3,18 +3,6 @@ Below is a set of instructions for setting up a development environment on your 
 ## Drivers
 Please refer to our wiki page on [installing drivers](https://github.com/Roastero/Openroast/wiki/Installing-Drivers) to ensure you have the appropriate drivers installed.
 
-### General
-Currently, the [freshroastsr700 module](https://github.com/Roastero/freshroastsr700) is not in pypi, and therefore cannot be installed with pip. The module is waiting for [Pyserial 3.0](https://github.com/pyserial/pyserial) to be released. This section is currently a work around and will not be necessary once the newest version of pyserial is released. Please install pyserial and the freshroastsr700 module by running the following (use pip instead of pip3 for Windows) before the ```pip3 install -r requirements.txt``` step:
-```
-git clone https://github.com/pyserial/pyserial.git
-cd pyserial
-pip3 install --upgrade .
-cd ..
-git clone https://github.com/Roastero/freshroastsr700.git
-cd freshroastsr700
-pip3 install --upgrade .
-```
-
 ### Mac
 ```
 brew install python3 PyQt5 qt5
