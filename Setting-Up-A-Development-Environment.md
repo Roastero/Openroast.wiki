@@ -4,6 +4,7 @@ Below is a set of instructions for setting up a development environment on your 
 Please refer to our wiki page on [installing drivers](https://github.com/Roastero/Openroast/wiki/Installing-Drivers) to ensure you have the appropriate drivers installed.
 
 ### Mac
+[Brew](https://github.com/Homebrew/install) must be installed.
 ```
 brew install python3 PyQt5 qt5 pkg-config freetype
 pip3 install virtualenv
