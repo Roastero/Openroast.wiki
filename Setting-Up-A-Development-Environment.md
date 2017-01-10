@@ -14,7 +14,8 @@ virtualenv venv -p python3
 source venv/bin/activate
 pip3 install -r requirements.txt
 export PYTHON_VERSION=$(python --version | sed -e 's/Python \(...\).*/\1/')
-cp -r /usr/local/Cellar/pyqt5/5.*/lib/python$PYTHON_VERSION/site-packages/PyQt5 venv/lib/python$PYTHON_VERSION/site-packages/
+export PYQT5_VERSION=$(ls -rt /usr/local/Cellar/pyqt5 | tail -n 1)
+cp -r /usr/local/Cellar/pyqt5/$PYQT5_VERSION/lib/python$PYTHON_VERSION/site-packages/PyQt5 venv/lib/python$PYTHON_VERSION/site-packages/
 cp /usr/local/lib/python$PYTHON_VERSION/site-packages/sip* venv/lib/python$PYTHON_VERSION/site-packages/
 python3 Openroast.py
 ```
