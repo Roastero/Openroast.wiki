@@ -13,8 +13,9 @@ cd Openroast
 virtualenv venv -p python3
 source venv/bin/activate
 pip3 install -r requirements.txt
-cp -r /usr/local/Cellar/pyqt5/5.5_1/lib/python3.5/site-packages/PyQt5 venv/lib/python3.5/site-packages/
-cp /usr/local/lib/python3.5/site-packages/sip* venv/lib/python3.5/site-packages/
+export PYTHON_VERSION=$(python --version | sed -e 's/Python \(...\).*/\1/')
+cp -r /usr/local/Cellar/pyqt5/5.*/lib/python$PYTHON_VERSION/site-packages/PyQt5 venv/lib/python$PYTHON_VERSION/site-packages/
+cp /usr/local/lib/python$PYTHON_VERSION/site-packages/sip* venv/lib/python$PYTHON_VERSION/site-packages/
 python3 Openroast.py
 ```
 
