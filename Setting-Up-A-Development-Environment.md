@@ -5,7 +5,7 @@ Please refer to our wiki page on [installing drivers](https://github.com/Roaster
 
 ### Mac
 ```
-brew install python3 PyQt5 qt5
+brew install python3 PyQt5 qt5 pkg-config freetype
 pip3 install virtualenv
 git clone https://github.com/Roastero/Openroast.git
 cd Openroast
