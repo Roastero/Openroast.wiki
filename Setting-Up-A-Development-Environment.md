@@ -4,7 +4,7 @@ Below is a set of instructions for setting up a development environment on your 
 Please refer to our wiki page on [installing drivers](https://github.com/Roastero/Openroast/wiki/Installing-Drivers) to ensure you have the appropriate drivers installed.
 
 ### Mac
-[Brew](https://github.com/Homebrew/install) must be installed.
+[Brew](https://github.com/Homebrew/install) must be installed. Note: The newer version of Pyqt5 installed by brew requires that the `requirements.txt` file specify matplotlib version of `1.5.3`.
 ```
 brew install python3 PyQt5 qt5 pkg-config freetype
 pip3 install virtualenv
