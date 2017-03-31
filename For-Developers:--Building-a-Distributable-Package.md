@@ -1,4 +1,3 @@
-#### THIS IS WORK IN PROGRESS... ###
 This information is aimed at developers who are maintaining the Openroast application.  Familiarity with python, several desktop operating systems, as well as scripting in several languages is assumed.
 
 This document describes the steps that a developer must execute to successfully create a distributable Openroast application package for Windows and Mac OS operating systems.
@@ -37,7 +36,7 @@ If you have already cloned the branch of interest (almost always master...) from
 
 Assuming you have a PowerShell window opened to the directory of interest as directed in the previous steps, you're ready to fetch the code from github.
 
-1. At the Power Shell prompt, type `build_win.ps1 -git_fetch` and press Enter.  You are now fetching the head of the master branch. (To fetch a different branch, type 'build_win.ps1 -branch_name <name> -git_fetch` instead, where <name> is the name of the branch you want to fetch.)
+1. At the Power Shell prompt, type `build_win.ps1 -git_fetch` and press Enter.  You are now fetching the head of the master branch. (To fetch a different branch, type `build_win.ps1 -branch_name <name> -git_fetch` instead, where <name> is the name of the branch you want to fetch.)
 2. You now have the code locally.  You'll want to `cd Roastero/Openroast` and continue working from there.
 
 ## 3. Incrementing the version number
@@ -48,7 +47,7 @@ In some instances, you may want to increment some part of the version number.  T
 
 ## 4. Creating a Windows Installer
 
-Assuming you're in PowerShell and currently in the `[YourWhateverFolderPath]\Roastero\Openroast` directory, you can create an installer build by typing `build_win.ps1 -make_installer` and pressing Enter.  The EXE-based installer will be created in the folder [YourWhateverFolderPath]\Roastero\Openroast\build\nsis.   You'll want to test this installer on a separate Windows machine to verify functionality.
+Assuming you're in PowerShell and currently in the `[YourWhateverFolderPath]\Roastero\Openroast` directory, you can create an installer build by typing `build_win.ps1 -make_installer` and pressing Enter.  The EXE-based installer will be created in the folder `[YourWhateverFolderPath]\Roastero\Openroast\build\nsis`.   You'll want to test this installer on a separate Windows machine to verify functionality.
 
 ## 5. Posting the installer on Github
 
@@ -65,8 +64,8 @@ Typically, a ZIP of the EXE installer is attached to the release and users can d
 
 It is assumed that the operations herein are being performed on a Macbook that has no developer tools installed. These instructions, and the associated tools that are downloaded during the process, will guide the developer through the process of generating a distributable Mac app.
 
-Starting from nothing - Setting up the development environment
---------------------------------------------------------------
+## 1. Starting from nothing - Setting up the development environment
+
 If you do not have homebrew or git set up, you can get all necessary build tools set up by downloading a single file from the Openroast github project, namely, the build_mac.sh file.
 
 Alternately, if you already have homebrew and git installed, you should clone the Openroast project into the folder of your choice, and go directly to step 3 in the instructions below.
@@ -83,17 +82,17 @@ b. A warning will appear with regards to pyenv.  Please read the warning and fol
 7. Enter `./build_mac.sh -n -p`. This will install Openroast app python package requirements and python build tools required to make the installer.
 8. You are now in a position to fetch the source code from github (if you haven't done so already).
 
-Getting the source code
------------------------
+## 2. Getting the source code
+
 If you have already cloned the branch of interest (almost always master...) from http://github.com/Roastero/Openroast, you can skip this section.
 
 Assuming you have a Terminal window opened to the directory of interest as directed in the previous steps, you're ready to fetch the code from github.
 
-1. At the Terminal prompt, type `./build_mac.sh -n -f` and press Enter.  You are now fetching the head of the master branch. (To fetch a different branch, type './build_mac.sh -n -b <name> -f` instead, where <name> is the name of the branch you want to fetch.)
-2. You now have the code locally.  You'll want to cd into Roastero/Openroast and continue working from there.
+1. At the Terminal prompt, type `./build_mac.sh -n -f` and press Enter.  You are now fetching the head of the master branch. (To fetch a different branch, type `./build_mac.sh -n -b <name> -f` instead, where <name> is the name of the branch you want to fetch.)
+2. You now have the code locally.  You'll want to `cd Roastero/Openroast` and continue working from there.
 
-Incrementing the version number
--------------------------------
+## 3. Incrementing the version number
+
 This is not a mandatory step.
 
 In some instances, you may want to increment some part of the version number.  The bumpversion utility is used to perform version number incrementing.  Since a release will typically involve multiple platforms (Windows, Mac OS, Linux source install...), it is recommended that the maintainer learn to use the bumpversion utility before starting to create installer builds, outside of the build script process.
@@ -102,14 +101,14 @@ If you want to increment any part of the version number, you can do so by
 1. making sure you're in the Openroast root folder in Terminal;
 2. typing `./build_mac.sh -n -i <part>`, where <part> is one of major, minor, patch, release, or iter. (Type `build_mac -h` to read the help text for this script to know more.)
 3. This will only work if your repository is clean (meaning, all changes have been committed). If that isn't the case, bumpversion will refuse to increment the version number.
-4. Once you have executed this successfully, you should `git push --tags origin <branch-name>` to commit the version tag and associated file changes to the Openroast project master.  (If this is unclear to you, you should contact a project maintainer for guidance...)
+4. Once you have executed this successfully, you should `git push --tags origin <branch-name>` to commit the version tag and associated file changes to the Openroast project origin.  (If this is unclear to you, you should contact a project maintainer for guidance...)
 
-Creating a Mac app contained in a DMG
--------------------------------------
+## 4. Creating a Mac app contained in a DMG
+
 Assuming you're in Terminal and currently in the `[YourWhateverFolderPath]\Roastero\Openroast` folder, you can create an app build by typing `./build_mac.sh -n -m` and pressing Enter.  A disk image (DMG) containing the app will be created in the folder `[YourWhateverFolderPath]/Roastero/Openroast/dmg`.   You'll want to test this app on a separate Mac machine to verify functionality.  
 
-Posting the installer on Github
--------------------------------
+## 5. Posting the installer on Github
+
 At this point, you have an app packaged as a DMG that you believe is functional and ready for distribution.
 
 Github currently makes it easy to create a release and attach installer files to the release.  With proper use of bumpversion, tags are created in the source repository and are visible in the releases tab on the Openroast github site. Release notes and files can be attached to a particular commit tag.  See existing release notes and attachments for guidance on creating a new release.
