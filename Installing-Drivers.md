@@ -1,3 +1,6 @@
+# DEPRECATED
+*As of version 1.2, the installers contain the necessary drivers and instructions for driver installation.  There is no need to follow these instructions for version 1.2 and later.*
+
 This is a guide to install the appropriate drivers on your desired platform for the FreshRoastSR700 coffee roaster.
 
 ## Windows
