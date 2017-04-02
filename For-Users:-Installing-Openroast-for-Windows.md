@@ -1,5 +1,3 @@
-# Windows Installation Process
-
 You do not need to install any software other than what is in the contents of the installation package.  All necessary software is provided in the package.
 
 ## Software and Driver Installation
