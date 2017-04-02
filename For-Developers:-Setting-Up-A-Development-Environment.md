@@ -1,3 +1,6 @@
+# DEPRECATED
+*The information below is not quite relevant for Openroast 1.2. This section will be updated soon.*
+
 Below is a set of instructions for setting up a development environment on your desired platform. 
 
 ## Drivers
