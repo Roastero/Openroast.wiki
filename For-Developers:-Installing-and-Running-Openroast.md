@@ -4,6 +4,13 @@ Running Openroast from source is possible in Linux as well as in Windows and OS 
 
 It is assumed that the reader is familiar with python, git, and shell scripting. If these terms aren't familiar to you, we suggest that you learn the basics of python and git source code control before reading any further.
 
+- [Windows](#running-from-source-in-windows-10)
+- [Mac](#running-from-source-in-mac-os-x)
+- [Ubuntu 14.04](#running-from-source-in-ubuntu-1404-linux)
+
+
+---
+
 ## Running from source in Windows 10
 
 For Windows 10, setting up to run Openroast from source involves running partway through the Windows build script. The build script installs all necessary tooling, including Python 3.5.  If you already have another version of Python installed, the build script will not discriminate between installed Python versions. It is up to the reader to determine how to ensure that Openroast is developed and executed in a Python 3.5 environment.  (The author runs a bare Win10 installation in a VirtualBox VM for this purpose.) 
@@ -29,6 +36,8 @@ For Windows 10, setting up to run Openroast from source involves running partway
 
 *Note that if you have more than one version of Python installed on your machine, you'll need to specify python 3.5 during requirements installs and when running `openroast/openroastapp.py`.*
 
+---
+
 ## Running from source in Mac OS X
 
 For Mac OS X, setting up to run Openroast from source involves running partway through the Mac build script. The build script installs all necessary tooling, including Python 3.5. The build script also installs pyenv and sets the python version for the folder to 3.5, so to make your life easier, you really should take advantage of the build script to set up your system to run from source. 
@@ -38,12 +47,14 @@ For Mac OS X, setting up to run Openroast from source involves running partway t
 3. In a Terminal window, `cd [your_folder]/Openroast`.
 4. At this point, to run Openroast, all you should need to do is type `python openroast/openroastapp.py` and the app should run.
 
+---
+
 ## Running from source in Ubuntu 14.04 Linux
 
 *This is the maintainer's primary setup. There should be equivalent means of setting up Openroast in other Linux variants, but they are not documented at this time.*
 
 For Ubuntu, you are about to
-1. Install python 3.5 in the `/opt` folder as an alternate version of python, as Ubuntu relies on the 2.7 and 3.4 versions that are installed with the OS and you do not want to mess with those installations.
+1. Install python 3.5 in the `/opt` folder as an alternate version of python, as Ubuntu 14.04 relies on the 2.7 and 3.4 versions that are installed with the OS and you do not want to mess with those installations.
 2. Install some 'possibly relevent' packages using apt-get.  'Possibly relevent,' because the maintainer installed these items following older versions of instructions for Openroast 1.0...
 3. Run Openroast 1.2 using your python 3.5 install.
 
