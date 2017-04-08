@@ -6,6 +6,6 @@ The key things to know about Openroast are:
 
 [For Developers: Installing and Building Openroast](https://github.com/Roastero/Openroast/wiki/For-Developers:-Installing-and-Running-Openroast)
 
-[For Developers: Building and Dsitributable Package](https://github.com/Roastero/Openroast/wiki/For-Developers:--Building-a-Distributable-Package)
+[For Developers: Building a Distributable Package](https://github.com/Roastero/Openroast/wiki/For-Developers:--Building-a-Distributable-Package)
 
 [For Developers: Openroast Color Palette](https://github.com/Roastero/Openroast/wiki/For-Developers:-Openroast-Color-Palette)
