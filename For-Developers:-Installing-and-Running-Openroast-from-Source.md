@@ -69,5 +69,45 @@ sudo ln -s /opt/python3.5/bin/python3.5 /usr/local/bin/py3.5
 
 After this, just typing py3.5 from the command line will use python 3.5, while at the same time, python 3.4 will remain untouched, and will not cause any "breakage" on your system.
 
-### Installing possibly relevant packages
-[TODO]
+### Installing packages
+
+You have to have installed python 3.5 in the manner described above for these instructions to work.
+
+Installing necessary tools:
+```
+sudo apt-get install git libfreetype6 libfreetype6-dev
+cd [desired_root_folder]
+git clone https://github.com/Roastero/Openroast.git
+cd Openroast
+```
+
+At this point, what you do depends on whether you intend on developing and testing, or simply running the app from source.
+
+#### Setting up to run the app from source, no intent to develop
+
+To simply run the app from source install using `setup.py` which will install all app dependencies:
+```
+py3.5 -mpip install .
+```
+*Be aware that if you invoke `pip3` on your machine, you're installing to the system's default python3 version. It's important to invoke pip for your python 3.5 install using `py3.5 -mpip` instead.*
+
+#### Setting up to run the app and make code changes
+
+The major difference here is you'll want to install with the `-e` option:
+```
+py3.5 -mpip install -e .
+```
+This should install all app dependencies. If it doesn't, you can explicitly install the dependencies:
+```
+py3.5 -mpip -r build-app-requirements.txt
+```
+### Running Openroast
+
+After all that, to run the app, you can either
+
+`/opt/python3.5/bin/openroast` 
+
+or, from the project root folder, 
+
+`py3.5 openroast/openroastapp.py`.
+
