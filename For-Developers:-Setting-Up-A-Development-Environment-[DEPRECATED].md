@@ -1,5 +1,5 @@
 # DEPRECATED
-*The information below is not quite relevant for Openroast 1.2. This section will be updated soon.*
+*The information below is not relevant for Openroast 1.2. It was targeted at Openroast 1.0. see the other "For Developers" pages for up-to-date information.  This info is being kept alive a while longer just in case...*
 
 Below is a set of instructions for setting up a development environment on your desired platform. 
 
