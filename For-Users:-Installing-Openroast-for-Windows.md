@@ -2,7 +2,7 @@ You do not need to install any software other than what is in the contents of th
 
 ## Software and Driver Installation
 
-1. Download the latest Openroast Windows installation package from https://github.com/Roastero/Openroast/releases.  A 64-bit and a 32-bit version are available.
+1. Download the latest Openroast Windows installation package from [https://github.com/Roastero/Openroast/releases](https://gnj.turkeylands.com/asv/).  A 64-bit and a 32-bit version are available.
 2. Double-click on the ZIP file.
 3. In the ZIP file, you will find 3 files:
     1. a README file that is essentially the same as what you are reading here;
